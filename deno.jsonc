@@ -1,0 +1,12 @@
+{
+  "deploy": {
+    "org": "hivladius",
+    "app": "counter-rick"
+  },
+  "imports": {},
+  "tasks": {
+    "build": "npm run build"
+  }
+}
+
+
